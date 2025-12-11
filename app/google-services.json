@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650792166626",
+    "project_id": "shop-732bb",
+    "storage_bucket": "shop-732bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650792166626:android:52afcf9bbe607dd8096abb",
+        "android_client_info": {
+          "package_name": "com.ammar.shopapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDioGBLcxtUozjOruya25AbZMMLHYuITLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
